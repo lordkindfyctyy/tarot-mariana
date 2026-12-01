@@ -1,4 +1,4 @@
-# Tarot Party con Mariana
+# Magas de Mercurio
 
 Página estática (un solo archivo, `index.html`), publicada con GitHub Pages desde la rama `main`.
 
